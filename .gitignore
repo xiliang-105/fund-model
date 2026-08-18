@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# 虚拟环境
+.venv/
+venv/
+env/
+
+# 模型缓存 / 本地产物
+model_artifacts/
+*.pkl
+*.joblib
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# 个人数据（不要上传自己的真实持仓）
+my_funds.csv
